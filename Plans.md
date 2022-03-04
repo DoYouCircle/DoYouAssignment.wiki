@@ -51,5 +51,8 @@ This application will be used to keep track of your (weekly) repeating assigmnen
 * integration with (google) calendar: add your dues as a reminder/date
 * integration with LMS: retrieve your ratings automatically
 
+## Aesthetics
 
+* 🔤Font: [I have to look up the one that I used for the logo]
+* visuals: pixel art (you know what I mean)
 
