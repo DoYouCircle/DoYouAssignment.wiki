@@ -1,10 +1,8 @@
-# Plans
-
-## About
+# About
 
 This application will be used to keep track of your (weekly) repeating assigmnents.
 
-## Structure
+# Structure
 
 * CLASS: Class/Category containing multiple assigmnents
   * ID: unique ID
@@ -36,22 +34,22 @@ This application will be used to keep track of your (weekly) repeating assigmnen
         * MAX: maximum of points reachable
         * PERCENTAGE: percentage of reached points
 
-## Features
+# Features
 
-### Release
+## Release
 
 * create classes/assigments/tasks easily
 * automatically generate the relevant data and save it to a databank
 * save & load your progress
 * simplistic UI
 
-### Future
+## Future
 
 * integration with Habitica: automatically create weekly ToDos for your assignments
 * integration with (google) calendar: add your dues as a reminder/date
 * integration with LMS: retrieve your ratings automatically
 
-## Aesthetics
+# Aesthetics
 
 * 🔤Font: [I have to look up the one that I used for the logo]
 * visuals: pixel art (you know what I mean)
