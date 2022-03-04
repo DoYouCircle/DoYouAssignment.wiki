@@ -36,6 +36,20 @@ This application will be used to keep track of your (weekly) repeating assigmnen
         * MAX: maximum of points reachable
         * PERCENTAGE: percentage of reached points
 
+## Features
+
+### Release
+
+* create classes/assigments/tasks easily
+* automatically generate the relevant data and save it to a databank
+* save & load your progress
+* simplistic UI
+
+### Future
+
+* integration with Habitica: automatically create weekly ToDos for your assignments
+* integration with (google) calendar: add your dues as a reminder/date
+* integration with LMS: retrieve your ratings automatically
 
 
 
