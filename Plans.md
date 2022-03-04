@@ -2,12 +2,25 @@
 
 ## About
 
-This application will be used to keep track of your repeating assigmnents.
+This application will be used to keep track of your (weekly) repeating assigmnents.
 
 ## Structure
 
-* Class: Class/Category containing multiple assigmnents
-  * ID
-  * ID
-  * ID
-  * ID
+* CLASS: Class/Category containing multiple assigmnents
+  * ID: unique ID
+  * NAME: readable name of the class
+  * DESCRIPTION: readable description of the class
+  * [*Category/Tags: this could be used to group classes or filter for specific types*]
+  * ASSIGNMENTS: a list of all assigmnents related to this class
+    * ID: unique ID
+    * NAME: readable name of the assigmnent
+    * DESCRIPTION: readable description of the assigmnent
+     * [*Category/Tags: this could be used to group assignments or filter for specific types*]
+    * WEEKS: number of weeks with assigments
+    * [*FirstDue: would be the date of the first assigment - usage depends on how we implement it*]
+    * GOAL: this is a bit tricky because there are multiple conditions that have to be fullfilled
+      * POINTSREACHED: there is a number of points to reach
+      * PERCENTAGEREACHED: there is a percentage of points from all assignments to reach
+        * HALFHALF: there is a percentage of points from both halfs of assignments to reach
+
+
