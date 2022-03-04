@@ -15,12 +15,27 @@ This application will be used to keep track of your (weekly) repeating assigmnen
     * ID: unique ID
     * NAME: readable name of the assigmnent
     * DESCRIPTION: readable description of the assigmnent
-     * [*Category/Tags: this could be used to group assignments or filter for specific types*]
+    * [*Category/Tags: this could be used to group assignments or filter for specific types*]
     * WEEKS: number of weeks with assigments
     * [*FirstDue: would be the date of the first assigment - usage depends on how we implement it*]
     * GOAL: this is a bit tricky because there are multiple conditions that have to be fullfilled
       * POINTSREACHED: there is a number of points to reach
       * PERCENTAGEREACHED: there is a percentage of points from all assignments to reach
         * HALFHALF: there is a percentage of points from both halfs of assignments to reach
+    * POINTS: everything related to the feedback
+      * REACHED: points given
+      * MAX: maximum of points reachable
+      * PERCENTAGE: percentage of reached points
+    * TASKS: a list of all tasks related to this assigment
+      * ID: unique ID
+      * NAME: readable name of the task
+      * DUE: the date where the task is due
+      * Submitted: bool - if the task is submitted
+      * POINTS: everything related to the feedback
+        * REACHED: points given
+        * MAX: maximum of points reachable
+        * PERCENTAGE: percentage of reached points
+
+
 
 
