@@ -31,7 +31,7 @@ e.g. "Übungsblatt 01"
 * NAME: readable name of the task
 * DUE: the date where the task is due
 * Submitted: bool - if the task is submitted
-* SCROE: points given
+* SCORE: points given
 * MAX: maximum of points reachable
 
 ### Conditions
