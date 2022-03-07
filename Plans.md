@@ -56,3 +56,8 @@ This application will be used to keep track of your (weekly) repeating assigmnen
 * 🔤Font: [I have to look up the one that I used for the logo]
 * visuals: pixel art (you know what I mean)
 
+# Conventions
+
+course: e.g. "Ex2"
+  * assigment group: e.g. "Ex2: Leseauftrag"
+    * assigment: e.g. "Übungsblatt 01"
