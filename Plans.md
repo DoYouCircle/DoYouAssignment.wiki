@@ -48,6 +48,7 @@ This application will be used to keep track of your (weekly) repeating assigmnen
 * integration with Habitica: automatically create weekly ToDos for your assignments
 * integration with (google) calendar: add your dues as a reminder/date
 * integration with LMS: retrieve your ratings automatically
+* integration with [Daily Dad Jokes](https://icanhazdadjoke.com/)
 
 # Aesthetics
 
