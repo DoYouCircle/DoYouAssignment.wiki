@@ -34,6 +34,16 @@ This application will be used to keep track of your (weekly) repeating assigmnen
         * MAX: maximum of points reachable
         * PERCENTAGE: percentage of reached points
 
+## Tables
+
+### Course
+
+### Assigment Group
+
+### Assigment
+
+### Conditions
+
 # Features
 
 ## Release
