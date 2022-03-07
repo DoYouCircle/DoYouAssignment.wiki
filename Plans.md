@@ -58,6 +58,6 @@ This application will be used to keep track of your (weekly) repeating assigmnen
 
 # Conventions
 
-course: e.g. "Ex2"
+* course: e.g. "Ex2"
   * assigment group: e.g. "Ex2: Leseauftrag"
     * assigment: e.g. "Übungsblatt 01"
