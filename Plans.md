@@ -38,6 +38,7 @@ This application will be used to keep track of your (weekly) repeating assigmnen
 
 ## Release
 
+* save and load data to a proper table (c# sql)
 * create classes/assigments/tasks easily
 * automatically generate the relevant data and save it to a databank
 * save & load your progress
