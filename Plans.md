@@ -44,7 +44,7 @@ e.g. "Übungsblatt 01"
 
 ### Release
 
-* save and load data to a proper table (c# sql)
+* save and load data to a proper table [c# SQLite](https://docs.microsoft.com/de-de/dotnet/standard/data/sqlite/?tabs=netcore-cli)
 * create classes/assigments/tasks easily
 * automatically generate the relevant data and save it to a databank
 * save & load your progress
